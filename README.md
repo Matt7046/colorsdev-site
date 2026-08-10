@@ -54,7 +54,8 @@ Refresh/cutover: `scripts/cutover-edge.sh` sul VPS.
 
 ## Search Console
 
-Sitemap: https://colorsdev.tech/sitemap.xml
+Sitemap: https://colorsdev.tech/sitemap.xml  
+Analisi personalità: https://colorsdev.tech/personality
 
 ## Brand / email
 

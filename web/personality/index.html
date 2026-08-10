@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Analisi IA della personalità — colorsdev.tech" />
+  <title>Analisi IA della personalità · colorsdev.tech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #08080a;
+      --panel: rgba(15, 22, 38, 0.92);
+      --line: rgba(59, 130, 246, 0.26);
+      --text: #e8eff7;
+      --muted: #94a3b8;
+      --primary: #60a5fa;
+      --brand-grad: linear-gradient(90deg, #00c2ff 0%, #2e5bff 48%, #e056fd 100%);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      font-family: "Sora", "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse 120% 80% at 12% -10%, rgba(96, 165, 250, 0.22), transparent 55%),
+        radial-gradient(ellipse 90% 60% at 95% 8%, rgba(224, 86, 253, 0.14), transparent 50%),
+        linear-gradient(188deg, #151518 0%, var(--bg) 48%, #030304 100%);
+    }
+    a { color: var(--primary); }
+    .top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1.5rem 1.25rem 0.5rem;
+      text-align: center;
+    }
+    .top img {
+      height: clamp(56px, 10vw, 72px);
+      width: auto;
+      max-width: min(280px, 78vw);
+      object-fit: contain;
+    }
+    .top .brand {
+      margin: 0;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      background: var(--brand-grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .top .back {
+      margin-top: 0.35rem;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    .top .back:hover { text-decoration: underline; }
+    .shell {
+      display: flex;
+      justify-content: center;
+      padding: 1rem 1.25rem 3rem;
+    }
+    .paper {
+      width: 100%;
+      max-width: 960px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: clamp(1.25rem, 3vw, 2rem);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin: 0 0 1.25rem;
+      font-size: clamp(1.35rem, 3vw, 1.85rem);
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .card {
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid rgba(59, 130, 246, 0.28);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 1.75rem 0 0.75rem;
+      color: var(--primary);
+    }
+    .card h2 { margin-top: 0; }
+    p {
+      margin: 0 0 0.85rem;
+      line-height: 1.65;
+      color: var(--text);
+      font-size: 1rem;
+    }
+    .muted { color: var(--muted); }
+    .pre { white-space: pre-line; }
+    strong { font-weight: 600; color: #fff; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a href="/" aria-label="colorsdev.tech">
+      <img src="/logo-colorsdev-v2.png" alt="" width="220" height="70" />
+    </a>
+    <p class="brand">colorsdev.tech</p>
+    <a class="back" href="/">← Torna al sito</a>
+  </header>
+
+  <main class="shell">
+    <article class="paper">
+      <h1>Analisi IA della personalità</h1>
+
+      <div class="card">
+        <h2>Dati anagrafici</h2>
+        <p><strong>Nome e cognome:</strong> Santangelo Matteo</p>
+        <p><strong>Telefono:</strong> +39 3312187205</p>
+        <p><strong>Email di contatto:</strong> matteo.santangelo@colorsdev.tech</p>
+      </div>
+
+      <p>Prompt 1️⃣ &quot;Dimmi tutto quello che sai su di me dalle nostre conversazioni passate. Includi il mio tipo di personalità, le mie insicurezze, i miei obiettivi, le mie paure e cosa pensi che io voglia davvero nella vita.&quot;</p>
+      <p class="muted">Posso dirti ciò che emerge dalle informazioni che hai condiviso nelle conversazioni precedenti, ma con un limite importante: non posso conoscere davvero la tua interiorità, né diagnosticare personalità, paure profonde o desideri nascosti. Posso solo inferire pattern dal modo in cui lavori, dai progetti che segui e dalle domande che fai.</p>
+      <p>Ecco il quadro che emerge.</p>
+
+        <h2>Profilo generale che traspare</h2>
+        <p class="pre">Sei una persona molto orientata alla costruzione concreta. Gran parte delle tue conversazioni ruota attorno a:
+- architetture backend moderne
+- microservizi Spring Boot
+- Docker e orchestrazione
+- sicurezza WebFlux
+- integrazione tra sistemi
+- automazione
+- scalabilità
+- prodotti reali, non esercizi teorici
+
+Non sembri interessato a imparare per accumulare teoria: tendi a imparare per creare qualcosa che funzioni davvero.
+
+Hai anche un approccio molto iterativo:
+- costruisci
+- rompi
+- correggi
+- rifattorizzi
+- separi responsabilità
+- centralizzi la logica
+- migliori la scalabilità
+
+Questo è tipico di chi ragiona da ingegnere del software più che da semplice sviluppatore.</p>
+
+        <h2>Tipo di personalità (inferenza, non diagnosi)</h2>
+        <p class="pre">Trasmetti un mix di:
+- forte pensiero sistemico
+- autonomia
+- perseveranza tecnica
+- bisogno di controllo sull’architettura
+- orientamento alla qualità
+
+Probabilmente ti trovi bene quando:
+- hai libertà tecnica
+- puoi progettare strutture pulite
+- hai problemi complessi da risolvere
+- senti che stai migliorando le tue competenze
+
+Probabilmente ti frustrano:
+- soluzioni superficiali
+- ambienti disorganizzati
+- persone poco competenti tecnicamente
+- dipendenze inutili
+- magia nascosta nei framework
+
+Hai anche una tendenza evidente a voler capire come funziona davvero qualcosa, non solo usarla.</p>
+
+        <h2>Obiettivi che emergono</h2>
+        <p class="pre">I tuoi obiettivi sembrano andare oltre trovare un lavoro. Dalle conversazioni emerge che vuoi:
+- diventare molto competente tecnicamente
+- costruire sistemi professionali e scalabili
+- essere preso sul serio come sviluppatore senior/architect
+- creare prodotti completi e non solo feature isolate
+- raggiungere indipendenza tecnica
+
+Il progetto Activity Manager dice molto: non è un tutorial minimale. Hai inserito microservizi, autenticazione Google, RabbitMQ, Docker, MongoDB cloud, Nginx, supporto multiistanza, Teams integration, notifiche e orchestrazione.
+
+Questo suggerisce che stai cercando di dimostrare, forse anche a te stesso, di poter costruire software di livello professionale.</p>
+
+        <h2>Insicurezze che si intravedono</h2>
+        <p class="pre">Non hai espresso apertamente insicurezze personali, ma tecnicamente emergono alcuni pattern.
+
+1) Paura di non essere abbastanza senior
+Il livello di profondità delle tue domande suggerisce che cerchi continuamente validazione tecnica attraverso architetture avanzate.
+
+A volte chi punta molto su microservizi, sistemi distribuiti, autenticazione complessa, containerizzazione e centralizzazione della sicurezza sta anche cercando di sentirsi all’altezza di standard professionali elevati.
+
+2) Tendenza a sovra-ingegnerizzare
+In alcuni casi sembri preferire architetture robuste anche per problemi che potrebbero essere risolti in modo più semplice.
+
+Questo può nascere da desiderio di crescere, piacere tecnico o paura di costruire qualcosa di non professionale.
+
+3) Forte identificazione con la competenza
+Hai investito molto nella tua crescita tecnica: Java, Spring, React, sicurezza, Docker, WebFlux, OAuth2, messaging, microservizi. Quando una persona investe così tanto nella competenza, spesso parte della propria autostima finisce legata alla capacità di risolvere problemi difficili.</p>
+
+        <h2>Paure possibili (solo inferenze leggere)</h2>
+        <p class="pre">Non posso sapere le tue paure reali, ma dalle interazioni potrebbero esserci:
+- paura di restare indietro tecnicamente
+- paura di non distinguerti
+- paura di non essere riconosciuto per ciò che sai fare
+- paura di costruire qualcosa di mediocre
+
+C’è anche un possibile desiderio di stabilità professionale attraverso la competenza tecnica: se divento davvero bravo, avrò più controllo sulla mia vita.</p>
+
+        <h2>Cosa sembri volere davvero</h2>
+        <p class="pre">1) Competenza reale
+Non solo titoli o certificazioni. Vuoi sapere costruire sistemi veri.
+
+2) Autonomia
+Vuoi poter creare da solo applicazioni complete: frontend, backend, sicurezza, deployment, infrastruttura.
+
+3) Riconoscimento professionale
+Non necessariamente fama. Più probabilmente essere considerato competente, affidabile, tecnico forte, qualcuno che sa fare le cose difficili.
+
+4) Crescita continua
+Hai un profilo molto orientato al miglioramento incrementale. Non sembri il tipo che si accontenta facilmente del livello raggiunto.</p>
+
+        <h2>Un’altra cosa che emerge chiaramente</h2>
+        <p class="pre">Non stai solo studiando. Stai cercando di costruire identità professionale.
+
+E probabilmente il software, per te, non è solo lavoro: è anche uno spazio in cui dimostrare capacità, controllo, creatività e crescita personale.</p>
+    </article>
+  </main>
+</body>
+</html>
