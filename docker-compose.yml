@@ -1,0 +1,27 @@
+# Edge nginx hub — colorsdev.tech platform
+# Porta 80/443 per tutte le app (AM, mail, password, sito, future).
+# Rete: stessa di Activity Manager / mail / password sul VPS.
+
+services:
+  nginx:
+    image: nginx:latest
+    container_name: nginx
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - /root/nginx-apps:/etc/nginx/apps-enabled:ro
+      # Un solo mount: ogni app sotto /root/<app>/web è visibile senza recreate
+      - /root:/var/www/root:ro
+      - /var/www/certbot:/var/www/certbot:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro
+      - /var/lib/letsencrypt:/var/lib/letsencrypt:ro
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    external: true
+    name: backend_app-network
