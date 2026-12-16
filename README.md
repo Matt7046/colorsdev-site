@@ -60,4 +60,4 @@ Analisi personalità: https://colorsdev.tech/personality
 ## Brand / email
 
 - Form → `matteo.santangelo@colorsdev.tech` (FormSubmit)
-- Prodotti: Activity Manager, Password Manager, Mail Manager, [FM27 Italian Youth Revolution](https://github.com/Matt7046/fm27-italian-youth-revolution)
+- Prodotti: Activity Manager, Password Manager, Mail Manager, [FM27 Italian Youth Revolution](https://colorsdev.tech/fm27-italian-youth-revolution/)
