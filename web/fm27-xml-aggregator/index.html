@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="FM27 XML Aggregator di Colors Dev unisce regole nazionali, continentali e internazionali esportate dall'Editor di Football Manager 27. Download e guide in italiano e inglese." />
+  <link rel="canonical" href="https://colorsdev.tech/fm27-xml-aggregator/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="FM27 XML Aggregator | Colors Dev" />
+  <meta property="og:description" content="Unisci più XML dell'Editor FM27 in un solo file. Verifica le fonti separatamente e scegli il gruppo principale." />
+  <meta property="og:url" content="https://colorsdev.tech/fm27-xml-aggregator/" />
+  <title>FM27 XML Aggregator | Colors Dev</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "FM27 XML Aggregator",
+    "description": "A Python tool for combining Football Manager 27 Editor XML rules and database changes.",
+    "url": "https://colorsdev.tech/fm27-xml-aggregator/",
+    "downloadUrl": "https://github.com/Matt7046/fm27-xml-aggregator/releases/download/v0.1.0/FM27-XML-Aggregator-v0.1.0.zip",
+    "softwareVersion": "0.1.0",
+    "operatingSystem": "Windows",
+    "applicationCategory": "DeveloperApplication",
+    "isAccessibleForFree": true,
+    "author": {"@type": "Person", "name": "Matteo Santangelo"},
+    "publisher": {"@type": "Organization", "name": "Colors Dev", "url": "https://colorsdev.tech/"}
+  }
+  </script>
+  <style>
+    :root { color-scheme: dark; font-family: "Segoe UI", system-ui, sans-serif; background: #080a10; color: #edf3fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(circle at 75% 0%, #142853 0, transparent 38%), radial-gradient(circle at 0% 50%, #211737 0, transparent 40%), #080a10; }
+    a { color: inherit; }
+    .wrap { max-width: 1080px; margin: auto; padding: 0 24px; }
+    header { border-bottom: 1px solid #29334b; }
+    nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 750; }
+    .brand img { width: 68px; height: auto; }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 20px; color: #aab9cf; font-size: .95rem; }
+    .navlinks a:hover, .text-link:hover { color: #83d8ff; }
+    main { padding: 68px 0 76px; }
+    .eyebrow { color: #80d5ff; text-transform: uppercase; letter-spacing: .14em; font-weight: 750; font-size: .77rem; }
+    h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.04; letter-spacing: -.05em; max-width: 820px; margin: 18px 0 22px; }
+    .lead { color: #b7c8dc; font-size: clamp(1.05rem, 2vw, 1.25rem); line-height: 1.65; max-width: 780px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 44px; }
+    .button { display: inline-block; padding: 13px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; border: 1px solid #5586db; background: #234d9d; }
+    .button:hover { background: #3163bd; }
+    .button.alt { background: #111b31; border-color: #3a516f; }
+    .button.alt:hover { background: #1c2a43; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { padding: 24px; border: 1px solid #283955; border-radius: 18px; background: rgba(15, 23, 40, .82); }
+    .card h2 { font-size: 1.12rem; margin: 0 0 10px; }
+    .card p, .card li { color: #adbed4; line-height: 1.65; }
+    .card p:last-child { margin-bottom: 0; }
+    section.lower { margin-top: 58px; border-top: 1px solid #29334b; padding-top: 40px; }
+    .lower h2 { margin: 0 0 16px; font-size: 1.65rem; }
+    .lower p, .lower li { color: #b7c8dc; line-height: 1.72; max-width: 850px; }
+    .lower ol { padding-left: 22px; }
+    .text-link { color: #8ad9ff; text-underline-offset: 3px; }
+    code { overflow-wrap: anywhere; }
+    .lang-label { display: inline-block; padding: 5px 10px; border: 1px solid #405677; border-radius: 999px; color: #b7c8dc; font-size: .83rem; }
+    footer { border-top: 1px solid #29334b; color: #93a6c1; padding: 25px 0 35px; font-size: .92rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } nav { align-items: flex-start; flex-direction: column; padding: 16px 0; } main { padding-top: 44px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Navigazione principale">
+      <a class="brand" href="https://colorsdev.tech/" aria-label="Colors Dev home"><img src="/logo-colorsdev-v2.png" alt="Logo Colors Dev" /> <span>Colors Dev</span></a>
+      <div class="navlinks"><a href="https://colorsdev.tech/">Home</a><a href="https://colorsdev.tech/fm27-italian-youth-revolution/">Italian Youth Revolution</a><a href="#english" lang="en">English</a></div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <p class="eyebrow">Software Colors Dev · Football Manager 27</p>
+    <h1>FM27 XML Aggregator</h1>
+    <p class="lead">Unisci in un solo file XML le regole avanzate e le modifiche al database esportate dall'Editor di Football Manager 27. Scegli quale nazione o gruppo di regole mettere per primo e controlla le collisioni rilevabili prima dell'importazione.</p>
+    <div class="actions">
+      <a class="button" href="https://github.com/Matt7046/fm27-xml-aggregator/releases/download/v0.1.0/FM27-XML-Aggregator-v0.1.0.zip">Scarica ZIP v0.1.0</a>
+      <a class="button alt" href="https://github.com/Matt7046/fm27-xml-aggregator">Codice e versioni su GitHub</a>
+    </div>
+    <div class="grid" aria-label="Funzioni dell'aggregatore">
+      <article class="card"><h2>Più fonti</h2><p>Unisci esportazioni nazionali, continentali e internazionali mantenendo i record XML originali.</p></article>
+      <article class="card"><h2>Controllo collisioni</h2><p>Il programma blocca sovrapposizioni rilevabili tra regole e modifiche agli stessi campi del database.</p></article>
+      <article class="card"><h2>Report verificabile</h2><p>Ottieni un report con fonti, ordine, conteggi e hash SHA-256 dell'XML generato.</p></article>
+    </div>
+    <section class="lower" aria-labelledby="usage-it">
+      <span class="lang-label">Italiano</span>
+      <h2 id="usage-it">Come si usa</h2>
+      <ol>
+        <li>Verifica <strong>ogni XML separatamente</strong> nell'Editor, partendo ogni volta da un database pulito. Le fonti non devono avere collisioni.</li>
+        <li>Estrai lo ZIP, installa Python 3 e prepara un manifest JSON con i percorsi degli XML e il gruppo principale. Fai doppio clic su <code>Avvia aggregatore.bat</code> e scegli il manifest.</li>
+        <li>Ricarica il database nell'Editor, importa l'XML creato, salva il FMF, verifica le regole disponibili e salva di nuovo. Prova le altre nazioni in una nuova partita.</li>
+      </ol>
+      <p>L'Editor verifica soltanto il <strong>gruppo principale</strong> dell'XML aggregato. Il programma produce XML, non FMF; il FMF viene creato dall'Editor. Per esempi e limiti tecnici, leggi la <a class="text-link" href="https://github.com/Matt7046/fm27-xml-aggregator/blob/main/README.md">guida italiana</a>.</p>
+    </section>
+    <section class="lower" id="english" lang="en" aria-labelledby="usage-en">
+      <span class="lang-label">English</span>
+      <h2 id="usage-en">How to use it</h2>
+      <p>Combine advanced rules and database changes from any number of national, continental, or international FM27 Editor XML exports. Choose the primary rule group and check for detectable collisions.</p>
+      <ol>
+        <li><strong>Verify every XML separately</strong> in the Editor, starting from a clean database each time. Sources must not contain collisions.</li>
+        <li>Extract the ZIP, install Python 3, and prepare a JSON manifest with the XML paths and primary group. Double-click <code>Launch aggregator.bat</code> and select the manifest.</li>
+        <li>Reload the database in the Editor, import the generated XML, save the FMF, verify the available rules, and save again. Test the other nations in a new game.</li>
+      </ol>
+      <p>The Editor verifies <strong>only the primary group</strong> of the merged XML. The tool creates XML, not FMF; the Editor creates the FMF. See the <a class="text-link" href="https://github.com/Matt7046/fm27-xml-aggregator/blob/main/README.en.md">English guide</a> for examples and technical limits.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© Colors Dev · Matteo Santangelo</span><a class="text-link" href="https://colorsdev.tech/">colorsdev.tech</a></div></footer>
+</body>
+</html>
