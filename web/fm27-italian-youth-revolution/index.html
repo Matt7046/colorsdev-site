@@ -101,6 +101,44 @@
       .card { padding: 18px; }
       section.lower { margin-top: 36px; padding-top: 28px; }
     }
+    #collaudo { scroll-margin-top: 18px; }
+    #collaudo .audit-tabs { border: 0; padding: 0; margin: 0; min-inline-size: 0; }
+    #collaudo .audit-tabs legend { padding: 0; margin: 0 0 14px; color: #8ad9ff; font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    #collaudo input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    #collaudo label { display: inline-block; padding: 9px 18px; margin: 0 6px 0 0; color: #c3d5ed; border: 1px solid #394d69; border-radius: 12px; font-size: .94rem; font-weight: 650; cursor: pointer; }
+    #collaudo input:checked + label { background: #193958; border-color: #73cfff; color: #e2f5ff; }
+    #collaudo input:focus-visible + label { outline: 3px solid #90defe; outline-offset: 4px; }
+    #audit-it:checked ~ [lang="en"], #audit-en:checked ~ [lang="it"] { display: none; }
+    #collaudo article { margin-top: 22px; }
+    #collaudo .audit-round { padding: 0; margin: 18px 0; overflow: hidden; border-radius: 16px; border: 1px solid #2a405d; }
+    #collaudo table { width: 100%; font-size: .96rem; border-collapse: collapse; line-height: 1.5; color: #c6d6e8; font-variant-numeric: tabular-nums; background: #0c1525; }
+    #collaudo th, #collaudo td { padding: 13px 15px; text-align: left; }
+    #collaudo td, #collaudo tbody th { border-top: 1px solid #26364f; }
+    #collaudo thead { font-size: .88rem; background: #162640; color: #c2d7ee; }
+    #collaudo tbody th { color: #f0f6ff; font-weight: 600; }
+    #collaudo tbody tr:nth-child(even) { background: #101c30; }
+    #collaudo .audit-checks th:first-child { width: 24%; }
+    #collaudo .audit-checks tr > :nth-child(2) { text-align: center; white-space: nowrap; }
+    #collaudo .audit-checks td:first-of-type, #collaudo .audit-squads td:nth-last-child(3) { color: #87e5db; font-weight: 700; }
+    #collaudo .audit-squads tr > :not(:first-child) { text-align: right; }
+    #collaudo h3 { margin: 32px 0 10px; font-size: 1.27rem; }
+    #collaudo strong { color: #f0f6ff; }
+    #collaudo .audit-note, #collaudo li { font-size: .94rem; }
+    #collaudo li + li { margin-top: 10px; }
+    @media (max-width: 760px) {
+      #collaudo table, #collaudo tbody, #collaudo tr, #collaudo td, #collaudo tbody th { display: block; }
+      #collaudo thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      #collaudo tr { padding: 15px 16px; }
+      #collaudo tr + tr { border-top: 1px solid #2a405d; }
+      #collaudo td, #collaudo tbody th { padding: 0; border-top: 0; }
+      #collaudo .audit-checks tbody tr { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 7px 10px; }
+      #collaudo .audit-checks tbody th:first-child { width: auto; }
+      #collaudo .audit-checks td:last-child { grid-column: 1 / -1; font-size: .91rem; }
+      #collaudo .audit-squads tbody tr { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px 8px; }
+      #collaudo .audit-squads tbody th { grid-column: 1 / -1; }
+      #collaudo .audit-squads tbody tr > td:not(:first-child) { text-align: left; }
+      #collaudo .audit-squads td::before { content: attr(data-title); display: block; font-size: .75rem; font-weight: 500; color: #afc1d9; }
+    }
   </style>
 </head>
 <body>
@@ -119,6 +157,7 @@
       <a class="button" href="https://colorsdev.tech/fm27-italian-youth-revolution/downloads/0.93.2/FM27-Italian-Youth-Revolution-V.0.93.2-package.zip" download>Download 0.93.2 <small>ZIP · 10.1 MB</small></a>
       <a class="button alt" href="#logos">Logos only · <span lang="it">Solo loghi</span></a>
       <a class="button alt" href="#install">Load order · <span lang="it">Ordine</span></a>
+      <a class="button alt" href="#collaudo">Test · <span lang="it">Collaudo V.0.94.0</span></a>
     </div>
     <div class="grid" aria-label="Project features">
       <article class="card"><h2>Playable youth football</h2><p>Italian U23, U20 and U18 sides, Primavera 1 and Primavera 2, with affiliated teams and youth competitions.</p></article>
@@ -161,6 +200,90 @@
         <p lang="it">L’ordine dei file non cambia gli ID di una carriera già iniziata. Il pacchetto standard corrisponde a Inter U20 <code>2000778270</code> e U18 <code>2000778299</code>. Se vedi <code>2000778272</code> e <code>2000778301</code>, conserva i <a class="text-link" href="https://github.com/Matt7046/fm27-italian-youth-revolution/tree/V.0.93.2/LogoConfigs/Passion4FM-ID-plus-2">file precedenti +2</a>. Altri database possono assegnare ID diversi.</p>
       </details>
     </section>
+    <section class="lower" id="collaudo" aria-labelledby="audit-title">
+      <fieldset class="audit-tabs">
+        <legend id="audit-title">FM27 · V.0.94.0 · 2026–2036</legend>
+        <input type="radio" name="audit-language" id="audit-it" checked><label for="audit-it" lang="it">Italiano</label>
+        <input type="radio" name="audit-language" id="audit-en"><label for="audit-en">English</label>
+      <article lang="it">
+        <h2>Collaudo di 10 stagioni</h2>
+        <p>Una carriera di Football Manager 27 dal 31 agosto 2026 al 10 agosto 2036, con Italian Youth Revolution V.0.94.0 in prova e Youth Intake Live 0.15.0. Abbiamo analizzato 41 salvataggi, dalla partenza ai 40 controlli trimestrali. <strong>La versione disponibile per il download resta la 0.93.2.</strong></p>
+        <div class="audit-round"><table class="audit-checks" aria-label="Collaudo di 10 stagioni"><thead><tr>
+        <th scope="col">Controllo</th>
+        <th scope="col">Risultato</th>
+        <th scope="col">Che cosa abbiamo verificato</th>
+        </tr></thead><tbody>
+          <tr><th scope="row">Champions e Youth League</th><td data-title="Risultato">360/360</td><td data-title="Che cosa abbiamo verificato">Per ogni stagione abbiamo confrontato i 36 club della fase campionato di Champions con le società madri delle 36 squadre giovanili dello stesso percorso in Youth League.</td></tr>
+          <tr><th scope="row">Squadre B in Youth League</th><td data-title="Risultato">0</td><td data-title="Che cosa abbiamo verificato">Abbiamo controllato le partecipanti in tutte le fasi osservate, compreso il percorso dei campioni nazionali, cercando squadre B, II o 2.</td></tr>
+          <tr><th scope="row">Prime squadre negli Allievi</th><td data-title="Risultato">0</td><td data-title="Che cosa abbiamo verificato">Nei tre gironi e nelle finali abbiamo verificato che giocassero le Under 18. Ogni stagione ha coinvolto 40 squadre.</td></tr>
+          <tr><th scope="row">Affiliate italiane U20</th><td data-title="Risultato">4.495/4.495</td><td data-title="Che cosa abbiamo verificato">Abbiamo verificato il legame di ogni Under 20 italiana prevista dalla mod con la propria società madre in ciascun salvataggio.</td></tr>
+          <tr><th scope="row">ID dei loghi</th><td data-title="Risultato">92/92</td><td data-title="Che cosa abbiamo verificato">Abbiamo confrontato gli ID di 52 U20 e 40 U18 con il pacchetto grafico. La verifica riguarda gli abbinamenti, senza controllo visivo di ogni stemma.</td></tr>
+          <tr><th scope="row">Modifiche XML</th><td data-title="Risultato">89.693</td><td data-title="Che cosa abbiamo verificato">Il numero di modifiche del file XML ripulito coincide con quello rilevato in ogni salvataggio della carriera.</td></tr>
+          <tr><th scope="row">Leve giovanili YIL</th><td data-title="Risultato">10/10</td><td data-title="Che cosa abbiamo verificato">Con Youth Intake Live (YIL) abbiamo verificato ogni marzo le nuove leve delle U18 di Inter, Milan, Atalanta e Juventus gestite dalla CPU e il ripristino delle gerarchie. In tutto sono entrati 593 giovani.</td></tr>
+        </tbody></table></div>
+        <h3>Quanti giocatori ci sono in rosa?</h3>
+        <p>Il 10 agosto 2036 risultavano 6.938 giocatori assegnati a 192 squadre. Le medie si riferiscono al 31 agosto 2026 e al 10 agosto del 2031 e del 2036. L’intervallo indica la rosa più piccola e la più grande nell’ultima rilevazione di ogni campionato.</p>
+        <div class="audit-round"><table class="audit-squads" aria-label="Quanti giocatori ci sono in rosa?"><thead><tr>
+        <th scope="col">Campionato</th>
+        <th scope="col">Squadre</th>
+        <th scope="col">Media 2026</th>
+        <th scope="col">Media 2031</th>
+        <th scope="col">Media 2036</th>
+        <th scope="col">Min–max 2036</th>
+        <th scope="col">Giocatori 2036</th>
+        </tr></thead><tbody>
+          <tr><th scope="row">Serie A</th><td data-title="Squadre">20</td><td data-title="Media 2026">27,9</td><td data-title="Media 2031">55,0</td><td data-title="Media 2036">56,2</td><td data-title="Min–max 2036">24–73</td><td data-title="Giocatori 2036">1.124</td></tr>
+          <tr><th scope="row">Serie B</th><td data-title="Squadre">20</td><td data-title="Media 2026">27,3</td><td data-title="Media 2031">47,0</td><td data-title="Media 2036">50,4</td><td data-title="Min–max 2036">22–82</td><td data-title="Giocatori 2036">1.007</td></tr>
+          <tr><th scope="row">Serie C</th><td data-title="Squadre">60</td><td data-title="Media 2026">25,2</td><td data-title="Media 2031">27,6</td><td data-title="Media 2036">31,5</td><td data-title="Min–max 2036">19–111</td><td data-title="Giocatori 2036">1.889</td></tr>
+          <tr><th scope="row">Primavera 1</th><td data-title="Squadre">20</td><td data-title="Media 2026">31,9</td><td data-title="Media 2031">35,6</td><td data-title="Media 2036">32,3</td><td data-title="Min–max 2036">17–50</td><td data-title="Giocatori 2036">646</td></tr>
+          <tr><th scope="row">Primavera 2</th><td data-title="Squadre">32</td><td data-title="Media 2026">18,9</td><td data-title="Media 2031">36,2</td><td data-title="Media 2036">41,3</td><td data-title="Min–max 2036">12–99</td><td data-title="Giocatori 2036">1.320</td></tr>
+          <tr><th scope="row">Allievi U18</th><td data-title="Squadre">40</td><td data-title="Media 2026">13,3</td><td data-title="Media 2031">25,0</td><td data-title="Media 2036">23,8</td><td data-title="Min–max 2036">13–43</td><td data-title="Giocatori 2036">952</td></tr>
+        </tbody></table></div>
+        <p class="audit-note">Ogni giocatore è contato una sola volta nella squadra a cui è assegnato nel salvataggio. Le liste di iscrizione possono essere più corte. Ogni rilevazione segue le partecipanti di quella stagione, incluse le U23 nei campionati senior. Per esempio, al 18 maggio 2034 il Südtirol U20 aveva 95 giocatori assegnati. Le statistiche della stagione riportavano 27 giocatori con almeno una presenza in campionato.</p>
+        <h3>Osservazioni e limiti</h3>
+        <ul><li>I passaggi del 2 luglio sono un controllo separato. YIL ha registrato 3.854 cambi di rosa nelle 37 società seguite. Alla prima verifica, il 3 luglio di ciascun anno, il giocatore si trovava nella rosa prevista in 3.825 casi su 3.854. Nel 2029, 12 giocatori della Salernitana risultavano nella rosa di origine. Nel 2033, 15 giocatori figuravano nella rosa di origine e uno non compariva in nessuna delle due rose. Nel 2035 un giocatore del Pisa risultava nella rosa di origine.</li><li>Per Azerbaigian, Albania, Armenia, Isole Fær Øer e Georgia abbiamo controllato le U20 interne dei club caricati. Al Pyunik, in Armenia, risulta una U18 ma manca la U20 interna. Nel 2035/36 il Qarabağ si è qualificato alla fase campionato di Champions. In Youth League ha giocato la sua U20 interna. Per le altre quattro federazioni non abbiamo osservato qualificazioni a quella fase di Champions.</li><li>Il lettore FM Save 0.21.0 supporta solo in parte la build 27.2.1. I risultati descrivono questa carriera e i dati leggibili nei salvataggi e nei registri del plugin.</li></ul>
+      </article>
+      <article lang="en">
+        <h2>10-season test</h2>
+        <p>One Football Manager 27 career from 31 August 2026 to 10 August 2036, using a test build of Italian Youth Revolution V.0.94.0 with Youth Intake Live 0.15.0. We analysed 41 saves, including the initial save and 40 quarterly checks. <strong>Version 0.93.2 remains the public download.</strong></p>
+        <div class="audit-round"><table class="audit-checks" aria-label="10-season test"><thead><tr>
+        <th scope="col">Check</th>
+        <th scope="col">Result</th>
+        <th scope="col">What we checked</th>
+        </tr></thead><tbody>
+          <tr><th scope="row">Champions and Youth League</th><td data-title="Result">360/360</td><td data-title="What we checked">Each season we matched the 36 clubs in the Champions League league phase to the parent clubs of the 36 youth sides on the corresponding Youth League path.</td></tr>
+          <tr><th scope="row">B teams in the Youth League</th><td data-title="Result">0</td><td data-title="What we checked">We checked for B, II and second teams across all observed rounds, including the domestic champions path.</td></tr>
+          <tr><th scope="row">Senior sides in the Allievi</th><td data-title="Result">0</td><td data-title="What we checked">We checked the three groups and finals for senior teams taking an U18 place. Each season featured 40 sides.</td></tr>
+          <tr><th scope="row">Italian U20 affiliates</th><td data-title="Result">4,495/4,495</td><td data-title="What we checked">We checked that every Italian U20 affiliate defined by the mod was linked to the expected parent club in each save.</td></tr>
+          <tr><th scope="row">Badge IDs</th><td data-title="Result">92/92</td><td data-title="What we checked">We matched 52 U20 and 40 U18 team IDs to the graphics pack. This checks the mappings without visually inspecting every badge.</td></tr>
+          <tr><th scope="row">XML changes</th><td data-title="Result">89,693</td><td data-title="What we checked">The number of edits in the cleaned XML file matched the count recorded in every save.</td></tr>
+          <tr><th scope="row">YIL youth intakes</th><td data-title="Result">10/10</td><td data-title="What we checked">Each March we checked Youth Intake Live (YIL) intakes into the U18 squads of AI-managed Inter, Milan, Atalanta and Juventus, and the return to normal squad order. The four clubs took in 593 players in total.</td></tr>
+        </tbody></table></div>
+        <h3>How large are the squads?</h3>
+        <p>On 10 August 2036, the 192 squads had 6,938 assigned players. The averages are snapshots from 31 August 2026 and 10 August in 2031 and 2036. The range shows each division’s smallest and largest squads in the final save.</p>
+        <div class="audit-round"><table class="audit-squads" aria-label="How large are the squads?"><thead><tr>
+        <th scope="col">Division</th>
+        <th scope="col">Teams</th>
+        <th scope="col">Avg. 2026</th>
+        <th scope="col">Avg. 2031</th>
+        <th scope="col">Avg. 2036</th>
+        <th scope="col">Range 2036</th>
+        <th scope="col">Players 2036</th>
+        </tr></thead><tbody>
+          <tr><th scope="row">Serie A</th><td data-title="Teams">20</td><td data-title="Avg. 2026">27.9</td><td data-title="Avg. 2031">55.0</td><td data-title="Avg. 2036">56.2</td><td data-title="Range 2036">24–73</td><td data-title="Players 2036">1,124</td></tr>
+          <tr><th scope="row">Serie B</th><td data-title="Teams">20</td><td data-title="Avg. 2026">27.3</td><td data-title="Avg. 2031">47.0</td><td data-title="Avg. 2036">50.4</td><td data-title="Range 2036">22–82</td><td data-title="Players 2036">1,007</td></tr>
+          <tr><th scope="row">Serie C</th><td data-title="Teams">60</td><td data-title="Avg. 2026">25.2</td><td data-title="Avg. 2031">27.6</td><td data-title="Avg. 2036">31.5</td><td data-title="Range 2036">19–111</td><td data-title="Players 2036">1,889</td></tr>
+          <tr><th scope="row">Primavera 1</th><td data-title="Teams">20</td><td data-title="Avg. 2026">31.9</td><td data-title="Avg. 2031">35.6</td><td data-title="Avg. 2036">32.3</td><td data-title="Range 2036">17–50</td><td data-title="Players 2036">646</td></tr>
+          <tr><th scope="row">Primavera 2</th><td data-title="Teams">32</td><td data-title="Avg. 2026">18.9</td><td data-title="Avg. 2031">36.2</td><td data-title="Avg. 2036">41.3</td><td data-title="Range 2036">12–99</td><td data-title="Players 2036">1,320</td></tr>
+          <tr><th scope="row">Allievi U18</th><td data-title="Teams">40</td><td data-title="Avg. 2026">13.3</td><td data-title="Avg. 2031">25.0</td><td data-title="Avg. 2036">23.8</td><td data-title="Range 2036">13–43</td><td data-title="Players 2036">952</td></tr>
+        </tbody></table></div>
+        <p class="audit-note">We counted each player once, in the squad assigned in the save. Competition registration lists can be shorter. Each snapshot uses that season’s participants, including U23 sides playing in senior divisions. For example, on 18 May 2034 Südtirol U20 had 95 assigned players. Season statistics listed 27 players with at least one league appearance.</p>
+        <h3>Observations and limitations</h3>
+        <ul><li>July moves were checked separately. YIL recorded 3,854 squad moves on 2 July across the 37 participating clubs over the test period. In the first checks on 3 July each year, 3,825 of 3,854 moves showed the player in the intended squad. In 2029, 12 Salernitana players were in their original squads. In 2033, 15 players were in their original squads and one was listed in neither squad. In 2035, one Pisa player was in his original squad.</li><li>We checked internal U20 squads at loaded clubs in Azerbaijan, Albania, Armenia, the Faroe Islands and Georgia. Pyunik in Armenia had a U18 squad but no internal U20 squad. In 2035/36 Qarabağ reached the Champions League league phase and its internal U20 side played in the Youth League. No club from the other four associations reached that Champions League stage in this career.</li><li>FM Save 0.21.0 has partial support for build 27.2.1. These findings cover this career and the data available in its saves and plugin logs.</li></ul>
+      </article>
+      </fieldset>
+    </section>
+
     <section class="lower" aria-labelledby="competitions-title">
       <h2 id="competitions-title">A connected path from U18 to U23</h2>
       <p>The editor data brings Italian youth clubs into playable competitions instead of leaving their development outside the career. Under 18 teams play in the three Allievi A/B groups; Under 20 teams compete in Primavera 1 and Primavera 2. The database includes the Primavera Cup, Primavera Super Cup and Viareggio Tournament. The former Allievi Super Cup retains its historical results.</p>
