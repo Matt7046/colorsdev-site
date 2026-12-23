@@ -57,6 +57,15 @@ Refresh/cutover: `scripts/cutover-edge.sh` sul VPS.
 Sitemap: https://colorsdev.tech/sitemap.xml  
 Analisi personalità: https://colorsdev.tech/personality
 
+Il vhost serve direttamente `web/personality/index.html` su `/personality`.
+Le varianti con barra finale o con `index.html` restituiscono 301 e mantengono i parametri.
+
+Le pagine pubbliche [Activity Manager](https://colorsdev.tech/activity-manager/),
+[Mail Manager](https://colorsdev.tech/mail-manager/) e
+[Password Manager](https://colorsdev.tech/password-manager/) usano `web/managers.css`
+e una copertina per ogni progetto. La home mantiene anche i collegamenti diretti alle app.
+Per pubblicare le schede, includere le sottocartelle di `web/`, il CSS e la sitemap.
+
 ## Brand / email
 
 - Form → `matteo.santangelo@colorsdev.tech` (FormSubmit)

@@ -433,6 +433,28 @@
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2), 0 0 20px rgba(71, 171, 255, 0.08);
   }
 
+  .cd-contact__product {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-width: 0;
+  }
+
+  .cd-contact__product > a:first-child {
+    border-radius: 14px 14px 0 0;
+    border-bottom: 0;
+  }
+
+  .cd-contact__product > a:first-child::after { content: "→"; }
+
+  .cd-contact__product .cd-contact__open {
+    min-height: 42px;
+    color: #97d8ff;
+    border-radius: 0 0 14px 14px;
+    padding-block: 0.55rem;
+    background: rgba(15, 29, 49, 0.78);
+    font-size: 0.78rem;
+  }
+
   .cd-contact__project-copy {
     display: grid;
     gap: 0.3rem;
@@ -631,13 +653,22 @@
       </div>
       <p class="cd-contact__eyebrow">Software e progetti digitali · Matteo Santangelo</p>
       <p class="cd-contact__lead">
-        Colors Dev sviluppa strumenti per organizzare il lavoro, gestire password e posta, e progetti per Football Manager. Esplora i progetti o raccontaci la tua idea.
+        Colors Dev sviluppa strumenti per organizzare le attività in famiglia, gestire password e posta, e progetti per Football Manager. Esplora i progetti o raccontaci la tua idea.
       </p>
       <p class="cd-contact__section-label">Progetti e strumenti</p>
       <div class="cd-contact__links">
-        <a href="https://activity-manager.colorsdev.tech/" target="_blank" rel="noopener"><span class="cd-contact__project-copy"><strong>Activity Manager</strong><small>Organizza e segui le attività.</small><small>Versione 1.0.1</small></span></a>
-        <a href="https://password.colorsdev.tech/" target="_blank" rel="noopener"><span class="cd-contact__project-copy"><strong>Password Manager</strong><small>Un archivio per le tue password.</small><small>Versione 1.0.0</small></span></a>
-        <a href="https://mail.colorsdev.tech/" target="_blank" rel="noopener"><span class="cd-contact__project-copy"><strong>Mail Manager</strong><small>Gestisci più caselle in un'unica posta.</small><small>Versione 2.0.0</small></span></a>
+        <div class="cd-contact__product">
+          <a href="https://colorsdev.tech/activity-manager/"><span class="cd-contact__project-copy"><strong>Activity Manager</strong><small>Organizza le attività in famiglia.</small><small>Versione 1.0.1</small></span></a>
+          <a class="cd-contact__open" href="https://activity-manager.colorsdev.tech/" target="_blank" rel="noopener" aria-label="Apri Activity Manager in una nuova scheda">Apri app</a>
+        </div>
+        <div class="cd-contact__product">
+          <a href="https://colorsdev.tech/password-manager/"><span class="cd-contact__project-copy"><strong>Password Manager</strong><small>Un archivio per le tue password.</small><small>Versione 1.0.0</small></span></a>
+          <a class="cd-contact__open" href="https://password.colorsdev.tech/" target="_blank" rel="noopener" aria-label="Apri Password Manager in una nuova scheda">Apri app</a>
+        </div>
+        <div class="cd-contact__product">
+          <a href="https://colorsdev.tech/mail-manager/"><span class="cd-contact__project-copy"><strong>Mail Manager</strong><small>Email e PEC in una sola app.</small><small>Versione 2.0.0</small></span></a>
+          <a class="cd-contact__open" href="https://mail.colorsdev.tech/" target="_blank" rel="noopener" aria-label="Apri Mail Manager in una nuova scheda">Apri app</a>
+        </div>
         <a href="https://colorsdev.tech/fm27-italian-youth-revolution/"><span class="cd-contact__project-copy"><strong>FM27 Italian Youth Revolution</strong><small>Sette gironi Under 18, Primavera e Youth League.</small><small>Football Manager 27 · 0.95.0</small></span></a>
         <a href="https://colorsdev.tech/fm27-youth-intake-live/"><span class="cd-contact__project-copy"><strong>FM27 Youth Intake Live</strong><small>Leve di marzo, contratti dal 1° giugno e passaggi del 2 luglio.</small><small>Football Manager 27 · Windows x64 · 0.16.1</small></span></a>
         <a href="https://colorsdev.tech/fm27-xml-aggregator/"><span class="cd-contact__project-copy"><strong>FM27 XML Aggregator</strong><small>Unisci regole dell'Editor FM27 in un XML.</small><small>Football Manager 27 · Windows · 0.1.1</small></span></a>
