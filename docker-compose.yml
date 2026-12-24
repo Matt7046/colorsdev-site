@@ -4,6 +4,11 @@
 
 services:
   nginx:
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
     image: nginx:latest
     container_name: nginx
     restart: always
@@ -13,8 +18,10 @@ services:
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
       - /root/nginx-apps:/etc/nginx/apps-enabled:ro
-      # Un solo mount: ogni app sotto /root/<app>/web è visibile senza recreate
-      - /root:/var/www/root:ro
+      # Expose only public assets. Update files in place or remount after replacing a web directory.
+      - /root/colorsdev-site/web:/var/www/root/colorsdev-site/web:ro
+      - /root/mail-manager/web:/var/www/root/mail-manager/web:ro
+      - /root/password-manager/web:/var/www/root/password-manager/web:ro
       - /var/www/certbot:/var/www/certbot:ro
       - /etc/letsencrypt:/etc/letsencrypt:ro
       - /var/lib/letsencrypt:/var/lib/letsencrypt:ro
